@@ -1,0 +1,71 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Purchase Role SummerPS</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"
+  />
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap');
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+  </style>
+</head>
+<body class="bg-black text-white">
+  <div class="min-h-screen flex flex-col items-center px-4 py-6" style="background-color:#0a0a0a;">
+    <div class="w-full max-w-md rounded-xl border border-pink-400/50 p-6 space-y-4" style="background:rgba(255 255 255 / 0.1);">
+      <h2 class="text-center font-extrabold text-white text-lg md:text-xl">Purchase Role SummerPS</h2>
+      <p class="text-center text-xs md:text-sm text-gray-300">
+        Available Payment Methods: <span class="font-semibold">Dana, Gopay, Qris</span> (All deposits will be given with the deposit event if exists)
+      </p>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <!-- Card 1 -->
+        <div class="relative rounded-lg border border-pink-400/50 p-4 bg-purple-700/40">
+          <div class="absolute top-0 left-0 bg-yellow-400 text-black text-[9px] font-semibold px-2 py-[2px] rounded-br-md z-10 select-none">Very Hot Sale!</div>
+          <img src="https://placehold.co/40x40/png?text=C&font=roboto" alt="GTPS SOURCE CPP logo, blue and white stylized C letter" class="mb-2" />
+          <h3 class="text-center font-bold text-white text-sm md:text-base mb-1">SECRET ROLE</h3>
+          <p class="text-center text-xs md:text-sm text-gray-400 line-through">500,000 IDR <span class="text-cyan-400 font-semibold">350,000 IDR</span></p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="relative rounded-lg border border-pink-400/50 p-4 bg-purple-700/40">
+          <div class="absolute top-0 left-0 bg-yellow-400 text-black text-[9px] font-semibold px-2 py-[2px] rounded-br-md z-10 select-none">Very Hot Sale!</div>
+          <img src="https://placehold.co/40x40/png?text=F&font=roboto" alt="ADMINISTRATOR logo, yellow folder icon" class="mb-2" />
+          <h3 class="text-center font-bold text-white text-sm md:text-base mb-1">ADMINISTRATOR</h3>
+          <p class="text-center text-xs md:text-sm text-gray-400 line-through">300,000 IDR <span class="text-cyan-400 font-semibold">200,000 IDR</span></p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="relative rounded-lg border border-pink-400/50 p-4 bg-purple-700/40">
+          <div class="absolute top-0 left-0 bg-yellow-400 text-black text-[9px] font-semibold px-2 py-[2px] rounded-br-md z-10 select-none">Very Hot Sale!</div>
+          <img src="https://placehold.co/40x40/png?text=UP&font=roboto" alt="STAFF logo, pixel art character with red hat" class="mb-2" />
+          <h3 class="text-center font-bold text-white text-sm md:text-base mb-1">STAFF</h3>
+          <p class="text-center text-xs md:text-sm text-gray-400 line-through">200,000 IDR <span class="text-cyan-400 font-semibold">150,000 IDR</span></p>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="relative rounded-lg border border-pink-400/50 p-4 bg-purple-700/40">
+          <div class="absolute top-0 left-0 bg-yellow-400 text-black text-[9px] font-semibold px-2 py-[2px] rounded-br-md z-10 select-none">Very Hot Sale!</div>
+          <img src="https://placehold.co/40x40/png?text=5&font=roboto" alt="DevMax logo, orange HTML5 shield icon" class="mb-2" />
+          <h3 class="text-center font-bold text-white text-sm md:text-base mb-1">DevMax (Weekly)</h3>
+          <p class="text-center text-xs md:text-sm text-gray-400 line-through">150,000 IDR <span class="text-cyan-400 font-semibold">120,000 IDR</span></p>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="relative rounded-lg border border-pink-400/50 p-4 bg-purple-700/40">
+          <div class="absolute top-0 left-0 bg-yellow-400 text-black text-[9px] font-semibold px-2 py-[2px] rounded-br-md z-10 select-none">Very Hot Sale!</div>
+          <img src="https://placehold.co/40x40/png?text=OSM&font=roboto" alt="SUPER DEVELOPER logo, colorful OSM text" class="mb-2" />
+          <h3 class="text-center font-bold text-white text-sm md:text-base mb-1">SUPER DEVELOPER</h3>
+          <p class="text-center text-xs md:text-sm text-gray-400 line-through">100,000 IDR <span class="text-cyan-400 font-semibold">80,000 IDR</span></p>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="relative rounded-lg border border-pink-400/50 p-4 bg-purple-700/40">
+          <div class="absolute top-0 left-0 bg-yellow-400 text-black text-[9px] font-semibold px-2 py-[2px] rounded-br-md z-10 select-none">Very Hot Sale!</div>
+          <img src="https://placehold.co/40x40/png?text=OSM&font=roboto" alt="OSM (Monthly) logo, colorful OSM text" class="mb-2" />
+          <h3 class="text-center
